@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Noorrraayyyyy!</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+h1{
+    font-size:4rem;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{ text-shadow:0 0 10px white; }
+    to{ text-shadow:0 0 30px white,0 0 50px white; }
+}
+
+p{
+    margin-top:20px;
+    font-size:1.3rem;
+    max-width:700px;
+    line-height:1.8;
+}
+
+.card{
+    background:#111;
+    margin:40px auto;
+    padding:30px;
+    border-radius:20px;
+    width:90%;
+    max-width:800px;
+    box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 30px;
+    background:white;
+    color:black;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.footer{
+    padding:40px;
+    opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>🎂 Happy Birthday Noorrraayyyyy 🎂</h1>
+    <p>
+        Today is all about celebrating one of the most amazing people in my life.
+        Thank you for all the laughs, memories, and moments that made life brighter.
+    </p>
+
+    <a class="btn" href="#message">Open Your Surprise ❤️</a>
+</div>
+
+<div class="card" id="message">
+    <h2>Dear Noorr Shahhhh!!!</h2>
+
+    <p>
+        Happy Birthday to the person who makes ordinary days feel special.
+        Thank you for being such an incredible friend.
+        I wish you happiness, success, peace, and countless reasons to smile.
+        May every dream you have come true and may this year be filled with unforgettable memories.
+        Keep shining, keep smiling, and never change the wonderful person you are.
+    </p>
+
+    <br>
+
+    <h3>✨ From Shah Jee ✨</h3>
+</div>
+
+<div class="card">
+    <h2>Reasons You're Awesome</h2>
+    <p>
+        ⭐ You're kind<br>
+        ⭐ You're funny<br>
+        ⭐ You're supportive<br>
+        ⭐ You're unforgettable<br>
+        ⭐ You're simply Noorrraayyyyy
+    </p>
+</div>
+
+<div class="footer">
+    Made with ❤️ by Shah Jee
+</div>
+
+</body>
+</html>
